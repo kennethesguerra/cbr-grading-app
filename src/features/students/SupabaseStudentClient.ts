@@ -1,4 +1,4 @@
-import { getSupabaseClient } from '../auth/supabaseClient'
+import { getSupabaseClient } from '../../auth/supabaseClient'
 import type {
   Student,
   StudentClient,
