@@ -1,0 +1,16 @@
+---
+description: Core product and quality guardrails for Marka
+alwaysApply: true
+---
+
+# Marka foundations
+
+- Build for professors: calm hierarchy, clear language, low cognitive load.
+- Run `npm run lint` and `npm run build` after implementation.
+- Keep authentication behind the `AuthClient` contract.
+- Never add secrets to source control or expose server credentials in Vite.
+- Preserve light and dark themes for every UI change.
+- Treat accessibility as a requirement: semantic controls, labels, focus states,
+  keyboard operation, and sufficient contrast.
+- Add an ADR when introducing a durable architectural dependency or pattern.
+- Keep project setup and environment documentation current.

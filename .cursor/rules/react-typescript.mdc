@@ -1,0 +1,18 @@
+---
+description: React and TypeScript implementation conventions
+globs: src/**/*.{ts,tsx}
+alwaysApply: false
+---
+
+# React and TypeScript
+
+- Use functional components, strict types, and `import type` where appropriate.
+- Keep route pages in `src/pages`, shared shells in `src/layouts`, and focused
+  reusable controls in `src/components`.
+- Put cross-cutting state behind typed providers or hooks.
+- Avoid vendor SDK calls in components; depend on a small application contract.
+- Model loading, empty, error, and authenticated states explicitly.
+- Do not use `any`, non-null assertions for uncertain data, or swallowed errors.
+- Prefer native semantic elements before adding ARIA.
+- Keep mock data obvious and replaceable; do not make mock-only assumptions part
+  of domain models.
