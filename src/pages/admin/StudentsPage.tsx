@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { Pencil, Plus, Trash2, UserRound, X } from 'lucide-react'
-import type { Student, StudentInput } from '../../students/StudentClient'
-import { supabaseStudentClient as studentClient } from '../../students/SupabaseStudentClient'
+import type { Student, StudentInput } from '../../features/students/StudentClient'
+import { supabaseStudentClient as studentClient } from '../../features/students/SupabaseStudentClient'
 
 type ModalState =
   | { mode: 'create' }

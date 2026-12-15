@@ -1049,6 +1049,316 @@ h2 {
   gap: 10px;
 }
 
+.groups-page {
+  padding-bottom: 56px;
+}
+
+.groups-toolbar {
+  display: flex;
+  margin-bottom: 22px;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.groups-toolbar h2 {
+  margin-bottom: 3px;
+}
+
+.groups-toolbar p,
+.group-dialog-heading p,
+.group-section-heading p {
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+
+.groups-toolbar .primary-button,
+.group-dialog .primary-button {
+  margin-top: 0;
+}
+
+.groups-table-card {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--surface);
+}
+
+.groups-table-wrap {
+  overflow-x: auto;
+}
+
+.groups-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.84rem;
+}
+
+.groups-table th,
+.groups-table td {
+  padding: 16px 18px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  white-space: nowrap;
+}
+
+.groups-table th {
+  color: var(--muted);
+  background: var(--surface-subtle);
+  font-size: 0.72rem;
+  font-weight: 720;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.groups-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.groups-table tbody tr:hover {
+  background: color-mix(in srgb, var(--surface-subtle) 55%, transparent);
+}
+
+.groups-table strong {
+  color: var(--text-h);
+  font-weight: 650;
+}
+
+.group-name-cell,
+.group-row-actions {
+  display: flex;
+  align-items: center;
+}
+
+.group-name-cell {
+  gap: 11px;
+}
+
+.group-table-icon {
+  display: inline-flex;
+  width: 34px;
+  height: 34px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  color: var(--primary);
+  background: var(--primary-soft);
+}
+
+.group-table-icon svg {
+  width: 17px;
+  height: 17px;
+}
+
+.group-row-actions {
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.group-dialog {
+  width: min(660px, calc(100% - 32px));
+  max-height: calc(100vh - 48px);
+  padding: 0;
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  color: var(--text);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.group-dialog::backdrop {
+  background: rgba(15, 10, 12, 0.55);
+  backdrop-filter: blur(3px);
+}
+
+.group-dialog-heading {
+  display: flex;
+  padding: 24px 26px 20px;
+  align-items: start;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.group-dialog-heading .eyebrow {
+  margin-bottom: 5px;
+}
+
+.group-dialog-heading h2 {
+  margin-bottom: 4px;
+  font-size: 1.4rem;
+}
+
+.group-dialog form {
+  padding: 24px 26px 26px;
+}
+
+.group-field {
+  display: grid;
+  gap: 7px;
+}
+
+.group-field label {
+  color: var(--text-h);
+  font-size: 0.8rem;
+  font-weight: 650;
+}
+
+.group-field input,
+.group-search input {
+  width: 100%;
+  min-height: 46px;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  color: var(--text-h);
+  background: var(--bg);
+  font: inherit;
+}
+
+.group-field input {
+  padding: 0 13px;
+}
+
+.group-field input:focus,
+.group-search:focus-within {
+  border-color: var(--primary);
+}
+
+.group-members-section {
+  margin-top: 24px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border);
+}
+
+.group-section-heading h3 {
+  margin-bottom: 3px;
+  color: var(--text-h);
+  font-size: 0.96rem;
+}
+
+.group-search {
+  display: flex;
+  height: 46px;
+  margin-top: 14px;
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  color: var(--muted);
+  background: var(--bg);
+}
+
+.group-search:focus-within {
+  outline: 3px solid color-mix(in srgb, var(--primary) 36%, transparent);
+  outline-offset: 2px;
+}
+
+.group-search > svg {
+  width: 17px;
+  height: 17px;
+  margin-left: 13px;
+  flex: 0 0 auto;
+}
+
+.group-search input {
+  min-width: 0;
+  padding: 0 13px 0 9px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+}
+
+.group-selected-members {
+  margin-top: 20px;
+}
+
+.group-members-label {
+  display: flex;
+  margin-bottom: 10px;
+  justify-content: space-between;
+  gap: 16px;
+  color: var(--muted);
+  font-size: 0.76rem;
+  font-weight: 650;
+}
+
+.group-member-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.group-member-card {
+  display: flex;
+  min-width: 0;
+  min-height: 48px;
+  padding: 7px 8px;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  color: var(--text-h);
+  background: var(--surface-subtle);
+  font-size: 0.8rem;
+  font-weight: 620;
+}
+
+.group-member-card > span:nth-child(2) {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.group-member-avatar {
+  display: inline-flex;
+  width: 30px;
+  height: 30px;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  border-radius: 9px;
+  color: var(--primary);
+  background: var(--primary-soft);
+}
+
+.group-member-avatar svg {
+  width: 15px;
+  height: 15px;
+}
+
+.group-member-card button {
+  display: inline-flex;
+  width: 30px;
+  height: 30px;
+  margin-left: auto;
+  padding: 0;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  border: 0;
+  border-radius: 8px;
+  color: var(--muted);
+  background: transparent;
+  cursor: pointer;
+}
+
+.group-member-card button:hover {
+  color: #b64747;
+  background: color-mix(in srgb, #b64747 10%, transparent);
+}
+
+.group-member-card button svg {
+  width: 15px;
+  height: 15px;
+}
+
+.group-dialog-actions {
+  display: flex;
+  margin-top: 26px;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
 .metric-grid {
   display: grid;
   margin-bottom: 24px;
@@ -1466,12 +1776,14 @@ h2 {
     flex-direction: column;
   }
 
-  .students-toolbar {
+  .students-toolbar,
+  .groups-toolbar {
     align-items: stretch;
     flex-direction: column;
   }
 
-  .students-toolbar .primary-button {
+  .students-toolbar .primary-button,
+  .groups-toolbar .primary-button {
     align-self: flex-start;
   }
 
@@ -1480,9 +1792,15 @@ h2 {
   }
 
   .student-dialog-heading,
-  .student-dialog form {
+  .student-dialog form,
+  .group-dialog-heading,
+  .group-dialog form {
     padding-right: 20px;
     padding-left: 20px;
+  }
+
+  .group-member-list {
+    grid-template-columns: 1fr;
   }
 
   .metric-grid {
