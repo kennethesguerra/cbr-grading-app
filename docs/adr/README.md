@@ -13,3 +13,4 @@ ADRs capture durable technical decisions and their trade-offs.
 
 - [ADR-001: React client architecture and design system](001-client-architecture.md)
 - [ADR-002: Provider-neutral authentication](002-auth-boundary.md)
+- [ADR-003: Component testing with Vitest](003-component-testing.md)

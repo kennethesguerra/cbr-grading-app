@@ -22,6 +22,9 @@ authentication must be enabled in the Supabase project.
 
 - `npm run dev` — start Vite with hot reload
 - `npm run lint` — run Oxlint
+- `npm test` — run the unit and component tests once
+- `npm run test:watch` — rerun affected tests while developing
+- `npm run test:coverage` — run tests and write an HTML coverage report
 - `npm run build` — type-check and create a production build
 - `npm run preview` — serve the production build locally
 
